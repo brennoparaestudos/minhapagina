@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Minha página</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,8 +15,79 @@
         
         <p class="profissao">Estudante de Análise e Desenvolvimento de Sistemas</p>
 
-        <img src="" alt="">
+        <img class="profile-photo" src="foto-perfil.jpg" alt="Foto de perfil" width="250px" height="250px">
 
+        <nav>
+            <a href="#sobre">Sobre Mim</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#formacao">Formação</a>
+        </nav>
     </header>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+
+            <p>Me chamo Brenno Vilas Boas, tenho <strong>18 anos</strong> e atualmente estou procurando estágios em desenvolmimento web <strong><em>Front-End</em></strong>. Tenho conhecimento em tecnologias como HTML, CSS e JavaScript, por isso meu foco atual é o estágio no desenvolmimento Front-End. Falando sobre hobbies gosto muito de qualquer coisa que envolva futebol, meu sonho inicial era fazer jornalismo somente para ser jornalista esportivo, mas fui lucido e entrei na area que pode gerar mais empregos no futuro proximo.</p>
+
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+
+            <ul>
+                <li class="hab-HTML">HTML</li>
+                <li class="hab-CSS">CSS</li>
+                <li class="hab-JS">JavaScript</li>
+                <li class="hab-Git">Git</li>
+                <li class="hab-GitHub">GitHub</li>
+            </ul>
+        </section>
+
+        <section id="formacao">
+            <h2>Formação Acadêmica</h2>
+
+            <table>
+                <caption>Minha Formação Acadêmica</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Curso</th>
+                        <th scope="col">Instituição</th>
+                        <th scope="col">Período</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Análise e Desenvolvimento de Sistemas</td>
+                        <td>UNIJORGE</td>
+                        <td>2026- 2028</td>
+                        <td>Em Progresso</td>
+                    </tr>
+                    <tr>
+                        <td>Ensino Médio</td>
+                        <td>Colégio Estadual Mário Augusto Teixeira de Freitas</td>
+                        <td>2023 - 2025</td>
+                        <td>Concluído</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Contato</h3>
+
+        <address>
+            <a href="mailto:brennovilasboas11@gmail.com">Email</a>
+            <a href="tel:+5571999999999">Telefone</a>
+            <p>Salvador - BA</p>
+        </address>
+
+        <a href="https://github.com/BrennoVB" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/brenno-vilas-boas-73b8153a8" target="_blank" rel="noopener noreferrer">Linkedin</a>
+
+        <p><small>© 2026 Brenno Vilas Boas Matos Santos</small></p>
+    </footer>
 </body>
 </html>

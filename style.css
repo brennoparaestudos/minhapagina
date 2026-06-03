@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+:root {
+    --bg: #0b1120;
+    --surface: #131c36;
+    --panel: #182544;
+    --highlight: #7c3aed;
+    --accent: #22d3ee;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --border: rgba(148, 163, 184, 0.18);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+}
+
+header {
+    background-color: #11203a;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin: 0;
+    color: #ffffff;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #ecebf7;
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--muted);
+    margin: 0 0 18px;
+}
+
+.profissao {
+    font-size: 1.1rem;
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background-color: rgba(124, 58, 237, 0.18);
+}
+
+main {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    width: 100%;
+}
+
+section {
+    margin-bottom: 28px;
+    padding: 28px;
+    background-color: var(--surface);
+    border-radius: 28px;
+    border: 1px solid var(--border);
+}
+
+#sobre,
+#habilidades,
+#formacao {
+    padding: 28px;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#habilidades ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 14px;
+}
+
+.hab-HTML,
+.hab-CSS,
+.hab-JS,
+.hab-Git,
+.hab-GitHub {
+    background-color: #111a34;
+    color: #e2e8f0;
+    border: 1px solid rgba(124, 58, 237, 0.35);
+    border-radius: 18px;
+    padding: 16px 18px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.hab-HTML:hover,
+.hab-CSS:hover,
+.hab-JS:hover,
+.hab-Git:hover,
+.hab-GitHub:hover {
+    background-color: #16224c;
+}
+
+.profile-photo {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 24px;
+    border-radius: 28px;
+    border: 3px solid rgba(124, 58, 237, 0.75);
+}
+
+#formacao {
+    overflow-x: auto;
+}
+
+#formacao table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    min-width: 560px;
+}
+
+#formacao caption {
+    caption-side: top;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+#formacao th,
+#formacao td {
+    padding: 14px 16px;
+    border: 1px solid rgba(148, 163, 184, 0.24);
+}
+
+#formacao th {
+    text-align: left;
+    color: #f8fafc;
+    background-color: #111a2f;
+}
+
+#formacao td {
+    color: #cbd5e1;
+}
+
+#formacao tr:nth-child(even) {
+    background-color: #0e152a;
+}
+
+footer {
+    background-color: #08121f;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 28px 24px;
+}
+
+footer h3 {
+    margin: 0 0 12px;
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+footer address {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+footer a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+footer p {
+    margin: 0;
+    color: var(--muted);
+}
+
+strong {
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+li {
+    font-size: 0.98rem;
+}
+
+li:hover {
+    color: #ffffff;
+}
